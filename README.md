@@ -83,6 +83,8 @@
 
 [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=houssiniabdelmoniim&layout=compact&theme=dark&bg_color=0D0D0D&title_color=FF2A2A&text_color=C9C9C9&border_color=9F2727&border_radius=19&langs_count=8&hide_border=false)](https://github.com/houssiniabdelmoniim)
 
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=houssiniabdelmoniim&bg_color=0d0d0d&color=ff2a2a&line=9f2727&point=ffffff&area=true&area_color=7f0000&hide_border=true)
+
 </div>
 
 ---
