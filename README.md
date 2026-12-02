@@ -81,7 +81,7 @@
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=houssiniabdelmoniim&theme=dark&background=0D0D0D&border_radius=19&ring=9F2727&fire=FF2A2A&currStreakLabel=FF2A2A&sideLabels=9F2727&border=9F2727)](https://git.io/streak-stats)
 
-[![Top Languages]([https://github-readme-stats.vercel.app/api/top-langs/?username=houssiniabdelmoniim&layout=compact&theme=dark&bg_color=0D0D0D&title_color=FF2A2A&text_color=C9C9C9&border_color=9F2727&border_radius=19&langs_count=8&hide_border=false](https://camo.githubusercontent.com/bfa7e649c9e05cbacefaf557bc8cda7d2eba82c19d1f9ae6750f3fcda2cd4082/68747470733a2f2f6769746875622d726561646d652d73746174732e76657263656c2e6170702f6170692f746f702d6c616e67732f3f757365726e616d653d616e776172656c6f75617264696e69266c61796f75743d636f6d70616374266c616e67735f636f756e743d382662675f636f6c6f723d306431313137267469746c655f636f6c6f723d37656537383726746578745f636f6c6f723d63396431643926626f726465725f636f6c6f723d33303336336426626f726465725f7261646975733d3132))](https://github.com/houssiniabdelmoniim)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=houssiniabdelmoniim&layout=compact&theme=dark&bg_color=0D0D0D&title_color=FF2A2A&text_color=C9C9C9&border_color=9F2727&border_radius=19&langs_count=8&hide_border=false)](https://github.com/houssiniabdelmoniim)
 
 
 </div>
