@@ -16,7 +16,7 @@
 - 🌱 Currently deepening my knowledge of backend architecture and networking
 - 🌐 Portfolio: *coming soon*
 
----
+--- 
 
 ## 💻 Tech Stack
  
