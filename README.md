@@ -50,7 +50,7 @@
 
 <a href="https://github.com/houssiniabdelmoniim/Portefolio"><img src="./Github code/project-portfolio.svg" alt="Portfolio" width="32%"></a>
 <a href="https://github.com/anwarelouardini/e-commerce-multi-role"><img src="./Github code/project-ecommerce.svg" alt="E-commerce Website" width="32%"></a>
-<img src="./assets/project-nodma.svg" alt="Nodma Toolkit v4" width="32%">
+<img src="./Github code/project-nodma.svg" alt="Nodma Toolkit v4" width="32%">
 
 </div>
 
