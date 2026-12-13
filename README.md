@@ -46,8 +46,6 @@
 
 ## 🚀 Featured Projects
 
-## 🚀 Featured Projects
-
 <div align="center">
 
 <a href="https://github.com/houssiniabdelmoniim/Portefolio"><img src="./assets/project-portfolio.svg" alt="Portfolio" width="32%"></a>
