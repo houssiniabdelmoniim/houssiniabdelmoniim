@@ -46,34 +46,15 @@
 
 ## 🚀 Featured Projects
 
-### 🎨 Portfolio
-> My Personal Portfolio built with Angular
+## 🚀 Featured Projects
 
-**Stack:** Angular · TypeScript · CSS
-**Repo:** [`github.com/houssiniabdelmoniim/Portefolio`](https://github.com/houssiniabdelmoniim/Portefolio)
+<div align="center">
 
----
+<a href="https://github.com/houssiniabdelmoniim/Portefolio"><img src="./assets/project-portfolio.svg" alt="Portfolio" width="32%"></a>
+<a href="https://github.com/anwarelouardini/e-commerce-multi-role"><img src="./assets/project-ecommerce.svg" alt="E-commerce Website" width="32%"></a>
+<img src="./assets/project-nodma.svg" alt="Nodma Toolkit v4" width="32%">
 
-### 🛒 E-commerce Website
-> A full-stack multi-role e-commerce platform app. I worked on the user experience of the platform, building a unified navigation between its spaces, harmonizing the client-side interfaces, and organizing user journeys to improve consistency and ease of use across the site.
-
-**Stack:** HTML · CSS · JavaScript · PHP
-**Repo:** [`github.com/anwarelouardini/e-commerce-multi-role`](https://github.com/anwarelouardini/e-commerce-multi-role)
-
----
-
-### ⚙️ Nodma Toolkit v4
-> Backend development on an internship project, built with .NET and PostgreSQL.
-
-- 🔐 API key middleware securing the Agent module
-- 🛡️ Security audit of the application's secrets
-- 🩺 Health check endpoint with correlation IDs for request tracing
-- 🗄️ Persistent audit log (InvoiceUnlocker) and HWID-based license registry on PostgreSQL
-
-**Stack:** .NET · C# · PostgreSQL
-**Context:** Internship project
-
----
+</div>
 
 ## 📊 GitHub Stats
 
