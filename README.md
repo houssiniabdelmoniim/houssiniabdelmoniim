@@ -1,5 +1,5 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f0000,100:ff2a2a&height=200&section=header&text=Abdelmoniim%20Houssini&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Full-Stack%20Developer&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
-
+ 
 <div align="center">
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=FF2A2A&center=true&vCenter=true&width=600&lines=Building+clean+web+applications;Exploring+backend+%26+networking;Always+learning%2C+always+shipping)](https://git.io/typing-svg)
