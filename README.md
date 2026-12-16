@@ -22,7 +22,7 @@
 
 <div align="center">
 
-<img src="./Github code/tech-stack.svg" alt="Frontend: HTML5, CSS3, JavaScript, TypeScript, Angular. Backend and database: C#, .NET, ASP.NET Core, Entity Framework, PHP, PostgreSQL. Other languages: C, Java, Python. Tools and platforms: Git, GitHub, Linux, VS Code, IntelliJ IDEA, Docker, Azure, Figma." width="100%">
+<img src="./Github code/tech-stack.svg" alt="Frontend: HTML5, CSS3, JavaScript, TypeScript, Angular. Backend and database: C#, .NET, ASP.NET Core, Entity Framework Core, PHP, PostgreSQL. Other languages: C, Java, Python. Tools and platforms: Git, GitHub, Linux, VS Code, IntelliJ IDEA, Docker, Azure, Figma." width="100%">
 
 </div>
 
