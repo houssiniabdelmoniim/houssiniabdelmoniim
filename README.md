@@ -20,6 +20,12 @@
 
 </div>
 
+<br>
+
+<sub><b>SKILL LEVELS</b> · out of 4</sub>
+
+<img src="./assets/skills-radar.svg" alt="Skills radar: Frontend 3.5, Design 3.5, Backend 2.8, Database 2.5, DevOps 2.5, Networking 2 (out of 4)" width="420">
+
 ---
 
 
@@ -40,7 +46,6 @@
 <a href="https://git.io/streak-stats"><img height="170" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=houssiniabdelmoniim&theme=dark&background=0D0D0D&border_radius=19&ring=9F2727&fire=FF2A2A&currStreakLabel=FF2A2A&sideLabels=9F2727&border=9F2727"></a>
 <a href="https://github.com/houssiniabdelmoniim"><img height="170" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=houssiniabdelmoniim&layout=compact&theme=dark&bg_color=0D0D0D&title_color=FF2A2A&text_color=C9C9C9&border_color=9F2727&border_radius=19&langs_count=6"></a>
 
-<br><br>
 
 <img src="https://raw.githubusercontent.com/houssiniabdelmoniim/houssiniabdelmoniim/output/github-snake-dark.svg" alt="Snake animation" width="90%">
 
