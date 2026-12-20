@@ -11,11 +11,7 @@
 
 ## 🧠 About Me
 
-- 🎓 Computer science student, passionate about building things that work
-- 🔧 Hands-on experience with full-stack development, from Angular front ends to .NET and PHP back ends
-- 🏢 Worked on **Nodma Toolkit v4** during my internship
-- 🌱 Currently deepening my knowledge of backend architecture and networking
-- 🌐 Portfolio: *coming soon*
+<img src="./Github code/about-id-card.svg" alt="Abdelmoniim Houssini, computer science student passionate about building things that work. Full-stack, from Angular front ends to .NET back ends. Worked on Nodma Toolkit v4 during his internship. Deepening backend architecture. Portfolio coming soon." width="100%">
 
 --- 
 
