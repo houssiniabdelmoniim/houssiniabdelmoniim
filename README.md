@@ -1,5 +1,12 @@
 <img src="./Github code/banner-matrix.svg" width="100%" alt="Abdelmoniim Houssini, Full-Stack Developer">
 
+<div align="center">
+
+<img src="./Github code/views-live.svg" height="28" alt="Live">
+<img src="https://komarev.com/ghpvc/?username=houssiniabdelmoniim&color=9f2727&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views">
+
+</div>
+
 ---
 
 ## 🧠 About Me
@@ -55,8 +62,8 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-9F2727?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelmoniim-houssini-903b04314/)
-[![Email](https://img.shields.io/badge/Email-9F2727?style=for-the-badge&logo=gmail&logoColor=white)](mailto:h.abdelmoniim@gmail.com)
+<a href="https://www.linkedin.com/in/abdelmoniim-houssini-903b04314/"><img src="./Github code/contact-linkedin.svg" alt="LinkedIn" height="52"></a>
+<a href="mailto:h.abdelmoniim@gmail.com"><img src="./Github code/contact-email.svg" alt="Email" height="52"></a>
 
 </div>
 
