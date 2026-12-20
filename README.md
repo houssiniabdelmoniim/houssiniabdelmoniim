@@ -28,7 +28,7 @@
 <img src="./Github code/skills-radar.svg" alt="Skills radar: Frontend 3.5, Design 3.5, Backend 2.8, Database 2.5, DevOps 2.5, Networking 2 (out of 4)" width="420">
 </div>
 
-
+---
 
 ## 🚀 Featured Projects
 
@@ -39,6 +39,8 @@
 <img src="./Github code/project-nodma.svg" alt="Nodma Toolkit v4" width="32%">
 
 </div>
+
+---
 
 ## 📊 GitHub Stats
 
