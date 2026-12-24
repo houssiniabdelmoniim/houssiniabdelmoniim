@@ -1,6 +1,6 @@
 <img src="./Github code/banner-matrix.svg" width="100%" alt="Abdelmoniim Houssini, Full-Stack Developer">
 
-<div align="center">
+<div align="center"> 
 
 <img src="./Github code/views-live.svg" height="28" alt="Live">
 <img src="https://komarev.com/ghpvc/?username=houssiniabdelmoniim&color=9f2727&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views">
