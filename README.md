@@ -70,4 +70,4 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f0000,100:ff2a2a&height=120&section=footer" width="100%" />
+<img src="./Github code/footer-rain.svg" alt="Thanks for visiting" width="100%">
