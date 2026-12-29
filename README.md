@@ -1,4 +1,4 @@
-<img src="./Github code/banner-matrix.svg" width="100%" alt="Abdelmoniim Houssini, Full-Stack Developer"> 
+<img src="./Github code/banner-matrix.svg" width="100%" alt="Abdelmoniim Houssini, Software Engineering Student"> 
 
 <div align="center"> 
  
