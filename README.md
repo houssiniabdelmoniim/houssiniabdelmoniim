@@ -5,19 +5,20 @@
 <img src="./Github code/views-live.svg" height="28" alt="Live">
 <img src="https://komarev.com/ghpvc/?username=houssiniabdelmoniim&color=9f2727&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views">
 
-</div>
+</div> 
 
----   
-
+ 
 <img src="./Github code/title-about.svg" alt="About Me" width="100%">
+
 
 <img src="./Github code/about-id-card.svg" alt="Abdelmoniim Houssini, computer science student passionate about building things that work. Full-stack, from Angular front ends to .NET back ends. Worked on Nodma Toolkit v4 during his internship. Deepening backend architecture. Portfolio coming soon." width="100%">
 
---- 
 
 <img src="./Github code/title-stack.svg" alt="Tech Stack" width="100%">
 
+
 <div align="center">
+
 
 <img src="./Github code/tech-stack.svg" alt="Frontend: HTML5, CSS3, JavaScript, TypeScript, Angular. Backend and database: C#, .NET, ASP.NET Core, Entity Framework Core, PHP, PostgreSQL. Other languages: C, Java, Python. Tools and platforms: Git, GitHub, Linux, VS Code, IntelliJ IDEA, Docker, Azure, Figma." width="100%">
 
@@ -33,9 +34,9 @@
 
 <img src="./Github code/dev-setup.svg" alt="My setup: VS Code and IntelliJ IDEA on Windows and Linux, with Git/GitHub, Figma and Azure." width="100%">
 
----
 
 <img src="./Github code/title-projects.svg" alt="Featured Projects" width="100%">
+
 
 <div align="center">
 
@@ -45,9 +46,9 @@
 
 </div>
 
----
 
 <img src="./Github code/title-stats.svg" alt="GitHub Stats" width="100%">
+
 
 <div align="center">
 
@@ -59,9 +60,9 @@
 
 </div>
 
----
 
 <img src="./Github code/title-contact.svg" alt="Contact" width="100%">
+
 
 <div align="center">
 
