@@ -12,8 +12,10 @@ import urllib.request
 USER = os.environ.get("GH_USER", "houssiniabdelmoniim")
 TOKEN = os.environ.get("GH_TOKEN", "")
 OUT = os.environ.get("OUT_FILE", "Github code/stats-card.svg")
+OUT_PLAYER = os.environ.get("OUT_PLAYER", "Github code/peace-and-coding.svg")
 
 BG, LINE, RED, DEEP = "#0b0607", "#2c1519", "#ff2a2a", "#7f0000"
+MID, PANEL = "#9f2727", "#130a0c"
 TXT, MUT, PINK = "#efe3e3", "#a08a8d", "#ffb3b3"
 PALETTE = ["#ff2a2a", "#ff8a4c", "#ffc27a", "#ffb3b3", "#9f2727"]
 OTHER = "#6e5a5d"
@@ -67,7 +69,35 @@ def fetch():
         n = ((ref.get("target") or {}).get("history") or {}).get("totalCount", 0)
         if lang and n:
             langs[lang] = langs.get(lang, 0) + n
-    return {"created": info["createdAt"][:10], "days": days, "langs": langs}
+    now = dt.datetime.now(dt.timezone.utc)
+    week_from = (now - dt.timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    year_from = (now - dt.timedelta(days=360)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    cc = gql(
+        "query($u:String!,$w:DateTime!,$y:DateTime!){user(login:$u){"
+        "w:contributionsCollection(from:$w){commitContributionsByRepository(maxRepositories:100){"
+        "contributions(first:100){nodes{occurredAt commitCount}}}}"
+        "y:contributionsCollection(from:$y){commitContributionsByRepository(maxRepositories:100){"
+        "contributions(first:1,orderBy:{field:OCCURRED_AT,direction:DESC}){nodes{occurredAt}}}}}}",
+        {"u": USER, "w": week_from, "y": year_from},
+    )["user"]
+    week_commits = sum(
+        n["commitCount"]
+        for repo in cc["w"]["commitContributionsByRepository"]
+        for n in repo["contributions"]["nodes"]
+    )
+    stamps = [
+        n["occurredAt"]
+        for repo in cc["y"]["commitContributionsByRepository"]
+        for n in repo["contributions"]["nodes"]
+    ]
+    last_commit = max(stamps)[:10] if stamps else None
+    return {
+        "created": info["createdAt"][:10],
+        "days": days,
+        "langs": langs,
+        "week_commits": week_commits,
+        "last_commit": last_commit,
+    }
 
 
 # ------------------------------------------------------------------ computing
@@ -195,6 +225,95 @@ def render(total, cur, best, created, slices, today):
     )
 
 
+# ------------------------------------------------------ Peace and Coding player
+LYRICS = ["no deadlines, just flow", "compile, breathe, repeat", "one commit at a time"]
+
+
+def last_session_text(last_commit, today):
+    if not last_commit:
+        return "no session yet"
+    d = dt.date.fromisoformat(last_commit)
+    gap = (today - d).days
+    if gap <= 0:
+        return "today"
+    if gap == 1:
+        return "yesterday"
+    return f"{d.strftime('%b')} {d.day}"
+
+
+def render_player(week_commits, last_text):
+    import random
+
+    W, H, CY = 830, 190, 95
+    esc = html.escape
+    css = (
+        f".lab{{font:700 9px {FONT};letter-spacing:2px;fill:{MUT}}}.cap{{font:700 10px {FONT};letter-spacing:3px;fill:{RED}}}"
+        f".sm{{font:10px {FONT};fill:{MUT}}}.big{{font:700 28px {FONT};fill:{TXT}}}"
+        f".vin{{transform-origin:82px {CY}px;animation:vn 6s linear infinite}}@keyframes vn{{to{{transform:rotate(360deg)}}}}"
+        ".dot{animation:dt 1.2s steps(1) infinite}@keyframes dt{50%{opacity:.25}}"
+        "@media (prefers-reduced-motion:reduce){*{animation:none!important}}"
+    )
+    defs = (
+        f'<radialGradient id="v" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="{RED}"/><stop offset=".25" stop-color="{DEEP}"/>'
+        f'<stop offset=".26" stop-color="#1a0b0d"/><stop offset="1" stop-color="#050203"/></radialGradient>'
+        f'<clipPath id="cp"><rect x="1" y="1" width="{W-2}" height="{H-2}" rx="14"/></clipPath>'
+    )
+    random.seed(3)
+    rain = ""
+    for _ in range(46):
+        x = random.uniform(10, 820); ln = random.uniform(10, 22)
+        dl = random.uniform(0, 2); du = random.uniform(0.9, 1.7)
+        rain += (f'<line class="rn" style="animation-duration:{du:.2f}s;animation-delay:-{dl:.2f}s" x1="{x:.0f}" y1="-30" '
+                 f'x2="{x-ln*.25:.0f}" y2="{-30+ln:.0f}" stroke="{PINK}" stroke-width="1" opacity=".2"/>')
+    css += ".rn{animation:rn linear infinite}@keyframes rn{to{transform:translate(-30px,260px)}}"
+    b = f'<g clip-path="url(#cp)">{rain}</g>'
+    b += f'<circle class="vin" cx="82" cy="{CY}" r="52" fill="url(#v)" stroke="{LINE}" stroke-width="2"/>'
+    for r in (34, 42, 48):
+        b += f'<circle class="vin" cx="82" cy="{CY}" r="{r}" fill="none" stroke="{MID}" stroke-width="1" opacity=".35"/>'
+    b += (f'<circle class="vin" cx="82" cy="{CY}" r="5" fill="{BG}"/>'
+          f'<rect class="vin" x="118" y="{CY-3}" width="20" height="2" fill="{PINK}" opacity=".5"/>')
+    css += ".arm{transform-origin:160px 30px;animation:arm 12s ease-in-out infinite}@keyframes arm{0%,4%{transform:rotate(-24deg)}14%,90%{transform:rotate(0deg)}98%,100%{transform:rotate(-24deg)}}"
+    b += (f'<g class="arm"><line x1="160" y1="30" x2="122" y2="96" stroke="{TXT}" stroke-width="3" stroke-linecap="round"/>'
+          f'<rect x="114" y="92" width="14" height="8" rx="2" fill="{RED}" transform="rotate(30 121 96)"/></g>'
+          f'<circle cx="160" cy="30" r="9" fill="{PANEL}" stroke="{MID}" stroke-width="2"/><circle cx="160" cy="30" r="3" fill="{RED}"/>')
+    tx = 190
+    b += f'<circle class="dot" cx="{tx}" cy="50" r="4" fill="{RED}"/><text class="cap" x="{tx+12}" y="54">NOW CODING</text>'
+    b += f'<text class="big" x="{tx}" y="98">Peace and Coding</text>'
+    # coffee next to the title
+    sx = 484
+    b += (f'<path d="M{sx} 78 h28 l-3 20 h-22z" fill="{PANEL}" stroke="{MID}" stroke-width="2" stroke-linejoin="round"/>'
+          f'<path d="M{sx+28} 82 c9 0 9 10 0 10" fill="none" stroke="{MID}" stroke-width="2"/>')
+    for i in range(3):
+        css += (f".st{i}{{animation:st{i} 3s ease-in-out infinite;animation-delay:-{i}s}}"
+                f"@keyframes st{i}{{0%{{transform:translateY(0);opacity:0}}30%{{opacity:.7}}100%{{transform:translateY(-16px);opacity:0}}}}")
+        b += f'<path class="st{i}" d="M{sx+7+i*7} 74 c-4 -5 4 -9 0 -14" fill="none" stroke="{PINK}" stroke-width="1.6" stroke-linecap="round"/>'
+    for i, t in enumerate(LYRICS):
+        a = i * 100 / len(LYRICS)
+        css += (f".ly{i}{{opacity:0;animation:ly{i} 12s ease-in-out infinite}}"
+                f"@keyframes ly{i}{{0%,{a:.1f}%{{opacity:0}}{a+4:.1f}%,{a+29:.1f}%{{opacity:1}}{a+33.3:.1f}%,100%{{opacity:0}}}}")
+        b += f'<text class="sm ly{i}" x="{tx}" y="119" style="fill:{PINK}" font-size="12">♪  {esc(t)}</text>'
+    css += ".pg{transform-box:fill-box;transform-origin:0 50%;animation:pgq 20s linear infinite}@keyframes pgq{0%{transform:scaleX(.02)}100%{transform:scaleX(1)}}"
+    b += (f'<rect x="{tx}" y="138" width="{526-tx}" height="5" rx="2.5" fill="{LINE}"/>'
+          f'<rect class="pg" x="{tx}" y="138" width="{526-tx}" height="5" rx="2.5" fill="{RED}"/>'
+          f'<text class="sm" x="{tx}" y="162">session in progress</text><text class="sm" x="526" y="162" text-anchor="end">∞</text>')
+    for i in range(22):
+        x = 580 + i * 10; h = 10 + ((i * 7) % 5) * 8
+        css += (f".e{i}{{transform-box:fill-box;transform-origin:50% 100%;animation:e{i} {0.7+(i%5)*.13:.2f}s ease-in-out infinite;animation-delay:-{i*.11:.2f}s}}"
+                f"@keyframes e{i}{{0%,100%{{transform:scaleY(.25)}}50%{{transform:scaleY(1)}}}}")
+        b += f'<rect class="e{i}" x="{x}" y="{100-h}" width="6" height="{h}" rx="3" fill="{RED if i%3==0 else MID}"/>'
+    c0 = 590
+    b += (f'<g fill="{TXT}"><path d="M{c0} 124 l10 -7 v14z"/><rect x="{c0-2}" y="117" width="2.5" height="14"/>'
+          f'<rect x="{c0+28}" y="117" width="4" height="14"/><rect x="{c0+36}" y="117" width="4" height="14"/>'
+          f'<path d="M{c0+66} 124 l-10 -7 v14z"/><rect x="{c0+66}" y="117" width="2.5" height="14"/></g>')
+    for i, (k, v) in enumerate([("THIS WEEK", f"{week_commits} commits"), ("LAST SESSION", last_text)]):
+        x = 580 + i * 120
+        b += f'<text class="lab" x="{x}" y="150">{k}</text><text class="sm" x="{x}" y="166" style="fill:{TXT}" font-size="12">{esc(v)}</text>'
+    label = f"Now coding: Peace and Coding. {week_commits} commits this week, last session {last_text}"
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{esc(label)}">'
+            f"<style>{css}</style><defs>{defs}</defs>"
+            f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="14" fill="{BG}" stroke="{LINE}" stroke-width="1.5"/>{b}</svg>')
+
+
 def main():
     if not TOKEN:
         raise SystemExit("GH_TOKEN is missing")
@@ -205,6 +324,8 @@ def main():
     os.makedirs(os.path.dirname(OUT) or ".", exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         f.write(svg)
+    with open(OUT_PLAYER, "w", encoding="utf-8") as f:
+        f.write(render_player(data["week_commits"], last_session_text(data["last_commit"], today)))
     print(f"ok: {total} contributions, streak {cur[0]}, best {best[0]}")
 
 
