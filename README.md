@@ -21,14 +21,9 @@
 </div>
 
 <br>
-<div align="center">
-<img src="./Github code/skills-radar.svg" alt="Skills radar: Frontend 3.5, Design 3.5, Backend 2.8, Database 2.5, DevOps 2.5, Networking 2 (out of 4)" width="420">
-</div>
-
-<br>
-
-<img src="./Github code/dev-setup.svg" alt="My setup: VS Code and IntelliJ IDEA on Windows and Linux, with Git/GitHub, Figma and Azure." width="100%">
-
+ 
+ 
+<img src="./Github code/peace-and-coding.svg" alt="Now coding: Peace and Coding. A lo-fi session player showing commits this week and last session." width="100%">
 
 <img src="./Github code/title-projects.svg" alt="Featured Projects" width="100%">
 
