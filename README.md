@@ -59,8 +59,8 @@
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/abdelmoniim-houssini-903b04314/"><img src="./Github code/contact-linkedin.svg" alt="LinkedIn" height="52"></a>
-<a href="mailto:h.abdelmoniim@gmail.com"><img src="./Github code/contact-email.svg" alt="Email" height="52"></a>
+<a href="https://www.linkedin.com/in/abdelmoniim-houssini-903b04314/"><img src="./Github code/contact-linkedin.svg" alt="My_LinkedIn" height="52"></a>
+<a href="mailto:h.abdelmoniim@gmail.com"><img src="./Github code/contact-email.svg" alt="My_Email" height="52"></a>
 
 </div>
 
